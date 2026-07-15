@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ammar Ahmed — Cinematic AI Portfolio
 
-## Getting Started
+Premium Next.js portfolio with cinematic intro, skills galaxy, project case studies, AI assistant, and interactive terminal.
 
-First, run the development server:
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Add your assets
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Place these files in `public/`:
 
-## Learn More
+| Asset | Path |
+|-------|------|
+| Intro video (16:9 MP4) | `public/videos/intro.mp4` |
+| Profile image | `public/images/profile.jpg` |
+| Resume PDF | `public/resume/Ammar-Ahmed-Resume.pdf` |
+| Project screenshots | `public/images/projects/<slug>/` |
 
-To learn more about Next.js, take a look at the following resources:
+Until the video is added, a cinematic fallback intro plays automatically (Skip Intro still works).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Update your info
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit:
 
-## Deploy on Vercel
+- `src/data/profile.ts` — name, bio, contact, journey, achievements
+- `src/data/projects.ts` — project case studies & live links
+- `src/data/skills.ts` — skills galaxy & tech wall
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 15 · React · TypeScript · Tailwind · Framer Motion · GSAP-ready · Lenis · Three.js / R3F · Lucide
+
+## Build
+
+```bash
+npm run build
+npm start
+```
